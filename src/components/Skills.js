@@ -10,6 +10,7 @@ import nodejs from "../assets/images/languages/nodejs.png";
 import sql from "../assets/images/languages/sql.png";
 import mysql from "../assets/images/languages/MySQL.png";
 import postgresql from "../assets/images/languages/postgresql.png";
+import python from "../assets/images/languages/Python.png";
 
 const Skills = (props) => {
   const [isVisible, setIsVisible] = useState(false);
@@ -31,6 +32,7 @@ const Skills = (props) => {
             <img src={ts} />
             <img src={react} />
             <img src={redux} />
+            <img src={python} />
             <img src={nodejs} />
             <img src={sql} />
             <img src={mysql} />
