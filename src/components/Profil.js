@@ -27,7 +27,7 @@ const Profil = (props) => {
             now ready on{" "}
             <span className="highlight">React/Redux and nodejs Express</span>. */}
             Hi, I'm a full-stack developer who builds for the web with{" "}
-            <span className="highlight">React, Node.js and PHP</span> — and more
+            <span className="highlight">React, Node.js and PHP</span> and more
             recently with{" "}
             <span className="highlight">LLMs and RAG pipelines</span>. After a
             full-stack bootcamp and time shipping CRMs and internal tools in
