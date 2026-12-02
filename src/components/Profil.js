@@ -15,8 +15,9 @@ const Profil = (props) => {
         <div className="name">
           <h1>Avigdor Partouche</h1>
           <h3>
-            Full Stack Developer -{" "}
-            <span className="highlight">React Nodejs</span>
+            {/* Full Stack Developer -{" "}
+            <span className="highlight">React Nodejs</span> */}
+            <span className="highlight">Full Stack - Generative AI</span> Developer
           </h3>
         </div>
         <div className="aboutme">
